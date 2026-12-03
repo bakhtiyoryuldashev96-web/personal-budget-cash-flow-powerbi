@@ -14,6 +14,7 @@ Two-page Power BI dashboard analyzing 1,000 personal finance transactions for 20
 
 ## What's inside
 **Page 1: Overview.** Total income, expenses and net savings, income and expense by time of day, weekly expense change, transaction amount by store, average transaction by region.
+
 **Page 2: Trends & Patterns.** Monthly income, expense and net cash flow, savings rate, weekday × time-of-day heatmap, average daily income and expense.
 
 ## Tools & skills
