@@ -3,8 +3,8 @@
 Two-page Power BI dashboard analyzing 1,000 personal finance transactions for 2024.
 
 ## Dashboard preview
-![Overview](screenshots/01_overview.png)
-![Trends & Patterns](screenshots/02_trends_patterns.png)
+![Overview](01_overview.png)
+![Trends & Patterns](02_trends_patterns.png)
 
 ## Key insights
 - Savings rate is 53%: for every $1 earned, about $0.53 is left.
